@@ -1,0 +1,6 @@
+├── ../../include （NatNet SDK头文件目录，含NatNetTypes.h等）
+├── ../../lib     （NatNet SDK库文件目录，含libNatNet.so等）
+├── build/        （可选，推荐_out-of-source_构建，避免生成文件污染源码目录）
+├── SampleClient.cpp （你的封装文件）
+├── test.cpp        （你的测试客户端文件）
+└── CMakeLists.txt  （上述配置文件）
