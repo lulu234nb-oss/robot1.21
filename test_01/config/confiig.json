@@ -1,0 +1,12 @@
+{
+  "robot_config": {
+    "robot_model": "UR5e"  
+  },
+  "natnet_config": {
+    "server_ip": "127.0.0.1",  
+    "local_ip": "127.0.0.1"    
+  },
+  "point_cloud_config": {
+    "output_file": "Client-outopt.pts"  
+  }
+}
